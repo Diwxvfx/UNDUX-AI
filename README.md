@@ -2,10 +2,6 @@
   <img src="https://raw.githubusercontent.com/Diwxvfx/UNDUX-AI/377a7bfc4b216aa2dc56b3c98bfe1c4d76ee326f/Assets%20UNDUX%20AI/UNDUX%20AI_%20One%20Prompt%2C%20One%20Output.png" alt="UNDUX AI — One Prompt, One Output banner" width="100%">
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Diwxvfx/UNDUX-AI/377a7bfc4b216aa2dc56b3c98bfe1c4d76ee326f/Assets%20UNDUX%20AI/UNDUX%20AI%20Interface%20Showcase.png" alt="UNDUX AI interface showcase" width="100%">
-</p>
-
 # UNDUX AI
 
 Ask once. Every working model has its turn.
@@ -13,8 +9,6 @@ Ask once. Every working model has its turn.
 UNDUX AI is a web app for passing one prompt through every working AI model your provider keys can use, in order, and streaming back the final improved answer. Each account can save any number of OpenAI-compatible provider keys on `/setup`. The backend discovers each key's catalog, strictly probes every candidate (a reply must contain visible text), keeps only the models that actually answer, and saves the working set. A run is a sequential relay: the first selected model drafts an answer, every next selected model receives the original question plus the current draft, checks it and makes the needed simple changes, and returns a complete improved draft. The last successful draft streams back as one answer. A model that errors, times out, refuses or returns no visible text is marked on its port, the previous draft is kept, and the relay moves on to the next model.
 
 Accounts are required: visitors sign in or sign up with email and password on `/login` before they can open the app. After sign-in or sign-up they land on `/setup`, where each account can add any number of OpenAI-compatible provider keys, test each one, pick working models from each key, and save them encrypted on the server. `Skip` opens the console on the shared server or demo provider. Profiles, saved runs, uploads and per-user provider keys live on the server, scoped to each Firebase account. The owner has a separate, unlinked dashboard at `#admin`.
-
-![UNDUX AI landing page with the live patch panel](frontend/public/screenshots/landing-hero.png)
 
 The panel is not a fixed list. In demo mode it shows twelve simulated ports so the whole workflow runs without a key. In live mode the count is whatever your saved keys and their selected models can field.
 
